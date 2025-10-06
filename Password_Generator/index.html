@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Pssword Generator</title>
+      <!-- css link -->
+      <link rel="stylesheet" href="./style.css" />
+   </head>
+   <body>
+      <div class="container">
+         <h1>Password Generator</h1>
+         <p class="text">Generate a strong unie password</p>
+         <!-- password display -->
+         <div class="password-display">
+            <input type="text" class="password" readonly />
+            <button class="copy-btn">
+               <img
+                  src="./copy-icon.svg"
+                  height="26"
+                  width="26"
+                  alt="copy icon"
+               />
+            </button>
+         </div>
+         <!-- customize password -->
+         <div class="options">
+            <div class="option slider-container">
+               <label for="slider-length">length</label>
+               <span class="length-value">12</span>
+               <input
+                  type="range"
+                  class="slider-length"
+                  value="12"
+                  min="8"
+                  max="50"
+               />
+            </div>
+            <div class="option">
+               <label for="uppercase">Uppercase (A-Z)</label>
+               <input type="checkbox" class="uppercase checkbox" checked />
+            </div>
+            <div class="option">
+               <label for="lowercase">Lowercase (a-z)</label>
+               <input type="checkbox" class="lowercase checkbox" />
+            </div>
+            <div class="option">
+               <label for="numbers">Numbers (0-9)</label>
+               <input type="checkbox" class="numbers checkbox" />
+            </div>
+            <div class="option">
+               <label for="symbols">Symbols (!@#$%^)</label>
+               <input type="checkbox" class="symbols checkbox" />
+            </div>
+         </div>
+         <!-- generate btn -->
+         <button class="generate-btn">Generate Password</button>
+         <!-- toast -->
+      </div>
+      <div class="toast">copied to clipboard</div>
+
+      <!-- js link -->
+      <script src="index.js"></script>
+   </body>
+</html>

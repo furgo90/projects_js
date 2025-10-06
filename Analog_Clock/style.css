@@ -1,0 +1,93 @@
+*,
+::before,
+::after {
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+}
+
+body {
+   /* font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+      "Lucida Sans Unicode", Geneva, Verdana, sans-serif; */
+   min-height: 100vh;
+   background: #fff;
+   color: #242424;
+   display: grid;
+   place-items: center;
+   font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.clock {
+   width: 400px;
+   height: 400px;
+   border: 12px solid #010203;
+   border-radius: 50%;
+   display: grid;
+   place-items: center;
+   background: #fafafa;
+   position: relative;
+}
+
+.number {
+   transform: rotate(calc(30deg * var(--n)));
+   position: absolute;
+   inset: 6px;
+   text-align: center;
+}
+
+.number span {
+   font-weight: 800;
+   font-size: 1.8rem;
+   transform: rotate(calc(-30deg * var(--n)));
+   display: inline-block;
+}
+
+.arrows {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 100%;
+}
+
+.arrows::before {
+   content: "";
+   border-radius: 50%;
+   position: absolute;
+   background: #e43f5a;
+   width: 18px;
+   height: 18px;
+   border: 2px solid #fafafa;
+   box-shadow: 0 0 8px #e43f5a;
+   z-index: 4;
+}
+
+.hand {
+   position: absolute;
+   transform-origin: bottom center;
+   bottom: 50%;
+   border-radius: 50% 50% 0 0;
+   --shadow: 0 0 6px;
+}
+
+.hour {
+   width: 12px;
+   height: 100px;
+   background: #183150;
+   box-shadow: var(--shadow) #1f4068;
+}
+
+.minute {
+   width: 6px;
+   height: 130px;
+   background: #e43f5a;
+   box-shadow: var(--shadow) #e43f5a;
+   transform: rotate(150deg);
+}
+
+.second {
+   width: 3px;
+   height: 160px;
+   background: #00a8cc;
+   box-shadow: var(--shadow) #00a8cc;
+   transform: rotate(50deg);
+}
